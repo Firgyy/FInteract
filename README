@@ -1,8 +1,8 @@
-FR : Merci d'utiliser le script LfInteract !
+FR : Merci d'utiliser le script FInteract !
 
 Installation
 1. Placez le script dans votre dossier de ressources.
-2. Ajoutez `ensure LfInteract` dans votre fichier server.cfg.
+2. Ajoutez `ensure FInteract` dans votre fichier server.cfg.
 3. Configurez le script via `shared/settings.lua`.
 4. Profitez de votre produit !
 
@@ -12,11 +12,11 @@ Rejoignez-nous directement sur Discord via ce lien : discord.gg/udKV5gbqeV.
 LfScripts.
 
 
-EN : Thank you for using the LfInteract script!
+EN : Thank you for using the FInteract script!
 
 Installation
 1. Place the script in your resources folder.
-2. Add `ensure LfInteract` to your server.cfg file.
+2. Add `ensure FInteract` to your server.cfg file.
 3. Configure the script via `shared/settings.lua`.
 4. Enjoy your product!
 
